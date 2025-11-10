@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-M-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gopinath S - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Required for the typing animation button font -->
+    <link href="https://fonts.googleapis.com/css?family=Philosopher:400,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Welcome Splash Screen - This will be displayed on page load -->
+    <div id="splashScreen" class="splash-screen">
+        <h1 class="splash-screen-text">Welcome to My Portfolio</h1>
+    </div>
+
+    <!-- Main Content - This div will contain all your existing portfolio content -->
+    <!-- It is initially hidden and will be shown after the splash screen fades out -->
+    <div id="mainContent" style="display: none;">
+
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="#home">Gopinath S</a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="theme-switch-wrapper">
+                    <span>Mode:</span>
+                    <label class="theme-switch" for="checkbox">
+                        <input type="checkbox" id="checkbox" />
+                        <div class="slider round"></div>
+                    </label>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container">
+            
+            <section id="home" class="page-section">
+                <div class="section-card">
+                    <div class="home-split-layout">
+                        <div class="home-image-col">
+                            <img src="assects/profile1.jpg" alt="Gopinath S - Profile Picture" class="profile-image">
+                        </div>
+                        <div class="home-text-col">
+                            <!-- MODIFIED: Wrapped 'I'm Gopinath S' in a span with a new class -->
+                            <h1 class="home-text-animate">Hey there, <span class="highlight-name">I'm Gopinath S</span></h1>
+                            <p class="home-text-animate">
+                                A tech explorer on a mission to build smart, impactful solutions.
+                                Currently diving deep into the world of innovation as a Master’s student.
+                                <br><br>
+                                Explore my journey — from code to creativity, from concepts to real-world projects.
+                                Let’s turn ideas into action!
+                            </p>
+                            <!-- MODIFIED: Added typing animation structure to "Know More" button -->
+                            <a href="#about" class="resume-download-btn nav-link-internal btn">
+                                <span class="txt-type" data-wait="3000" data-words='["Know More", "About Me", "My Journey"]'>
+                                    <span class="txt"></span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="about" class="page-section">
+                <div class="section-card">
+                    <h1>About Me</h1>
+                    <p>
+                        Hello! I'm Gopinath S, currently pursuing a Master of Computer Applications at Coimbatore Institute of Technology (2024 - 2026). My objective is to grow as a skilled professional by leveraging creativity, leadership, and technical expertise to contribute to innovation and growth.
+                    </p>
+                    <p>
+                        I hold a Bachelor's degree in Computer Applications from Bishop Heber College (2021-2024), where I gained a solid foundation and also took on leadership responsibilities as the Joint Secretary of the BCA Department.
+                    </p>
+                    <p>
+                        My technical skills include programming in Python, Java, and JavaScript. I have hands-on experience in web development, particularly with the MERN stack (MongoDB, Express, React, Node.js), along with HTML and CSS. I further developed these skills during a MERN Full Stack Development Internship at Revamp Academy in Coimbatore (Sept 2024-Dec 2024). I'm an active listener and strive to apply leadership qualities in my work.
+                    </p>
+                    <h2>My Skills</h2>
+                    <ul>
+                        <li><strong>Programming Languages:</strong> Python, Java, JavaScript</li>
+                        <li><strong>Web Frontend:</strong> HTML, CSS, React</li>
+                        <li><strong>Web Backend:</strong> Node.js, Express</li>
+                        <li><strong>Databases:</strong> MongoDB</li>
+                        <li><strong>Web Stack:</strong> MERN (MongoDB, Express, React, Node.js)</li>
+                        <li><strong>Soft Skills:</strong> Leadership, Active Listening</li>
+                        <li><strong>Certifications:</strong> MERN Stack, Basics of SQL, Foundation in UX Design</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <section id="projects" class="page-section">
+                <div class="section-card">
+                    <h1>My Projects</h1>
+                    <p>Here are some of the projects I've worked on. Click a card for details or use arrows to navigate!</p>
+
+                    <div class="project-slider">
+                        <div class="project-slides-container">
+                            <div class="project-slide" data-project-index="0">
+                                <div class="project-post-card">
+                                    <div class="post-header">
+                                        <img src="assects/profile1.jpg" alt="Gopinath S" class="post-profile-pic">
+                                        <div class="post-author-info">
+                                            <span class="post-author-name">Gopinath S</span>
+                                            <span class="post-timestamp">Project 1 • Java Servlets, JSP, MySQL</span>
+                                        </div>
+                                    </div>
+                                    <div class="post-content">
+                                        <h3 class="post-title">Chowzy - Food Cart Web Application</h3>
+                                        <p class="post-description">
+                                            Developed a food ordering web app implementing user login, dynamic menus, cart-based ordering, and an integrated admin panel for managing restaurants, food items, and orders.
+                                        </p>
+                                        <div class="post-media">
+                                            <img src="assects/food.jpg" alt="Chowzy Project Screenshot">
+                                        </div>
+                                    </div>
+                                    <div class="post-actions">
+                                        <span><i class="action-icon">👍</i> Like</span>
+                                        <span><i class="action-icon">💬</i> Comment</span>
+                                        <span><i class="action-icon">↪️</i> Share</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="project-slide" data-project-index="1">
+                                <div class="project-post-card">
+                                    <div class="post-header">
+                                        <img src="assects/profile1.jpg" alt="Gopinath S" class="post-profile-pic">
+                                        <div class="post-author-info">
+                                            <span class="post-author-name">Gopinath S</span>
+                                            <span class="post-timestamp">Project 2 • IoT, Embedded Systems</span>
+                                        </div>
+                                    </div>
+                                    <div class="post-content">
+                                        <h3 class="post-title">Smart Bin IoT Project</h3>
+                                        <p class="post-description">
+                                            Developed an IoT-enabled smart bin that automates waste management by monitoring fill levels and alerting for efficient collection, improving resource allocation.
+                                        </p>
+                                        <div class="post-media">
+                                            <img src="assects/bin.jpg" alt="Smart Bin Project Screenshot">
+                                        </div>
+                                    </div>
+                                    <div class="post-actions">
+                                        <span><i class="action-icon">👍</i> Like</span>
+                                        <span><i class="action-icon">💬</i> Comment</span>
+                                        <span><i class="action-icon">↪️</i> Share</span>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                            <div class="project-slide" data-project-index="2">
+                                <div class="project-post-card">
+                                    <div class="post-header">
+                                        <img src="assects/profile1.jpg" alt="Gopinath S" class="post-profile-pic">
+                                        <div class="post-author-info">
+                                            <span class="post-author-name">Gopinath S</span>
+                                            <span class="post-timestamp">Project 3 • Electrical Coils, Physics Principles</span>
+                                        </div>
+                                    </div>
+                                    <div class="post-content">
+                                        <h3 class="post-title">Wireless Energy Transmission</h3>
+                                        <p class="post-description">
+                                            Designed and implemented a system using electric coils to transfer power wirelessly, demonstrating advancements in energy efficiency and wireless technology concepts.
+                                        </p>
+                                        <div class="post-media">
+                                            <img src="assects/wire.png" alt="Wireless Energy Project Screenshot">
+                                        </div>
+                                    </div>
+                                    <div class="post-actions">
+                                        <span><i class="action-icon">👍</i> Like</span>
+                                        <span><i class="action-icon">💬</i> Comment</span>
+                                        <span><i class="action-icon">↪️</i> Share</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- NEW PROJECT CARD: Stock Management and Profit Analysis System -->
+                            <div class="project-slide" data-project-index="3">
+                                <div class="project-post-card">
+                                    <div class="post-header">
+                                        <img src="assects/profile1.jpg" alt="Gopinath S" class="post-profile-pic">
+                                        <div class="post-author-info">
+                                            <span class="post-author-name">Gopinath S</span>
+                                            <span class="post-timestamp">Project 4 • Python, Tkinter, MySQL</span>
+                                        </div>
+                                    </div>
+                                    <div class="post-content">
+                                        <h3 class="post-title">Stock Management and Profit Analysis System</h3>
+                                        <p class="post-description">
+                                            Developed a comprehensive system for tracking stock purchases and sales, providing real-time profit/loss calculations and graphical reports to aid investment management.
+                                        </p>
+                                        <div class="post-media">
+                                            <img src="assects/stock.jpg" alt="Stock Management Project Screenshot">
+                                        </div>
+                                    </div>
+                                    <div class="post-actions">
+                                        <span><i class="action-icon">👍</i> Like</span>
+                                        <span><i class="action-icon">💬</i> Comment</span>
+                                        <span><i class="action-icon">↪️</i> Share</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- END NEW PROJECT CARD -->
+
+                            <!-- NEW PROJECT CARD: Smart Health Monitoring System for Kids -->
+                            <div class="project-slide" data-project-index="4">
+                                <div class="project-post-card">
+                                    <div class="post-header">
+                                        <img src="assects/profile1.jpg" alt="Gopinath S" class="post-profile-pic">
+                                        <div class="post-author-info">
+                                            <span class="post-author-name">Gopinath S</span>
+                                            <span class="post-timestamp">Project 5 • Python, ML, Flask</span>
+                                        </div>
+                                    </div>
+                                    <div class="post-content">
+                                        <h3 class="post-title">Smart Health Monitoring System for Kids</h3>
+                                        <p class="post-description">
+                                            Assists parents and health professionals in monitoring children's health through predictive machine learning models, offering early detection and actionable guidance.
+                                        </p>
+                                        <div class="post-media">
+                                            <img src="assects/kids.jpg" alt="Smart Health Monitoring System for Kids Screenshot">
+                                        </div>
+                                    </div>
+                                    <div class="post-actions">
+                                        <span><i class="action-icon">👍</i> Like</span>
+                                        <span><i class="action-icon">💬</i> Comment</span>
+                                        <span><i class="action-icon">↪️</i> Share</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- END NEW PROJECT CARD -->
+
+                        </div>
+                        <button class="slider-btn prev-btn" aria-label="Previous Project">&larr;</button>
+                        <button class="slider-btn next-btn" aria-label="Next Project">&rarr;</button>
+                    </div> 
+                    <div id="project-detail-area">
+                        
+                        <div id="project-detail-0" class="project-detail-content">
+                            <button class="close-detail-btn" aria-label="Close details">&times;</button>
+                            <h2>Chowzy - Food Cart Web Application (Details)</h2>
+                            <h3>Objective</h3>
+                            <p>The Food Cart Web Application is developed to offer a seamless online food ordering experience. Users can browse food items from various restaurants, add them to a cart, manage item quantities, remove items, and complete their order through a checkout process. The system is built using Java Servlets, JSP, and MySQL, ensuring both efficiency and scalability.</p>
+                            <h3>Features</h3>
+                            <ul>
+                                <li><strong>User Authentication:</strong> Provides registration and login functionality for secure access. Implements session management to associate actions with logged-in users.</li>
+                                <li><strong>Restaurant and Food Management:</strong> Displays restaurant names and associated food items dynamically. Fetches food details from the database for real-time updates on the menu page.</li>
+                                <li><strong>Cart Functionality:</strong> Enables users to add food items to the cart with a chosen quantity. Supports updating and removing items from the cart. Automatically clears cart items when users switch between restaurants.</li>
+                                <li><strong>Checkout Process:</strong> Displays detailed cart summaries including quantities, prices, and total cost. Allows users to place orders and stores order data in the database. Clears the cart automatically after a successful order placement.</li>
+                                <li><strong>Admin Module:</strong> Offers a separate secure login for administrators. Allows management of food items: add, update, or remove from the menu. Enables updating of food prices and restaurant information. Supports removal of restaurants from the platform. Provides visibility into all user orders, including item, quantity, price, and user details.</li>
+                            </ul>
+                            <h3>Modules</h3>
+                            <ul>
+                                <li><strong>User Module:</strong> Manages user registration, login, and session control.</li>
+                                <li><strong>Restaurant Module:</strong> Displays a list of restaurants and their respective food items.</li>
+                                <li><strong>Cart Module:</strong> Handles all cart-related operations including add, update, remove, and view.</li>
+                                <li><strong>Order Module:</strong> Manages order submission, data storage, and cart clearance post-order.</li>
+                                <li><strong>Admin Module:</strong> Supports food and restaurant management, as well as order monitoring.</li>
+                            </ul>
+                            <h3>Technology Stack</h3>
+                            <p>
+                                <strong>Frontend:</strong> JSP, HTML, CSS<br>
+                                <strong>Backend:</strong> Java Servlets, JDBC<br>
+                                <strong>Database:</strong> MySQL<br>
+                                <strong>Server:</strong> Apache Tomcat
+                            </p>
+                            <h3>Database Design</h3>
+                            <p><strong>Tables Overview:</strong></p>
+                            <ul>
+                                <li><strong>users:</strong> user_id, name, email, password</li>
+                                <li><strong>admins:</strong> admin_id, username, password</li>
+                                <li><strong>restaurants:</strong> restaurant_id, name, location</li>
+                                <li><strong>food:</strong> food_id, food_name, price, restaurant_id</li>
+                                <li><strong>cart:</strong> user_id, food_id, quantity</li>
+                                <li><strong>orders:</strong> order_id, user_id, total_amount, order_date</li>
+                                <li><strong>order_details:</strong> order_id, food_id, quantity, price</li>
+                            </ul>
+                            <h3>Key Functionalities</h3>
+                            <ul>
+                                <li><strong>Dynamic Food Menu:</strong> Loads food items dynamically based on the selected restaurant.</li>
+                                <li><strong>Cart Management:</strong> Supports adding, updating, and removing items from the cart. Displays real-time cart content and totals.</li>
+                                <li><strong>Order Management:</strong> Stores comprehensive order data, including totals and individual items. Automatically clears the cart once the order is placed.</li>
+                                <li><strong>Admin Management:</strong> Provides tools for managing food items and restaurants. Enables tracking of all user orders and updates to pricing and menus.</li>
+                            </ul>
+                        </div>
+
+                        <div id="project-detail-1" class="project-detail-content">
+                            <button class="close-detail-btn" aria-label="Close details">&times;</button>
+                            <h2>Smart Bin – IoT-Based Waste Management System (Details)</h2>
+                            <h3>Objective</h3>
+                            <p>This project is a hardware-integrated IoT solution designed to automate and optimize waste management. It enhances urban cleanliness and operational efficiency by monitoring bin fill levels in real-time and intelligently controlling access to prevent overfilling.</p>
+                            <h3>Project Overview</h3>
+                            <p>This system uses ultrasonic sensors and microcontrollers to monitor the fill level of a bin. When the bin reaches its capacity, it automatically locks the lid to prevent further waste disposal and alerts municipal or facility staff for immediate collection. This ensures hygienic surroundings and prevents overflowing waste.</p>
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li><strong>Real-Time Fill Level Monitoring:</strong> Equipped with ultrasonic sensors, the system continuously measures the garbage level inside the bin.</li>
+                                <li><strong>Smart Lock Mechanism:</strong> When the bin is full, the lid remains closed and does not open for further disposal, thus preventing overflow and promoting hygiene.</li>
+                                <li><strong>Automated Alerts and Notifications:</strong> Sends notifications via SMS, email, or dashboard alerts to relevant authorities when the bin is near or completely full.</li>
+                                <li><strong>IoT Connectivity:</strong> Utilizes Wi-Fi-enabled microcontrollers (e.g., NodeMCU or ESP8266) to transmit data to a central server or cloud dashboard.</li>
+                                <li><strong>Energy-Efficient Operation:</strong> Designed to consume minimal power and support battery or solar operation for long-term use.</li>
+                                <li><strong>Centralized Dashboard:</strong> Real-time status of all smart bins is visible through a web or mobile interface for easy monitoring and optimized collection routes.</li>
+                                <li><strong>Scalability:</strong> Multiple smart bins can be deployed across urban or industrial areas and integrated into a single network.</li>
+                            </ul>
+                            <h3>Hardware Components</h3>
+                            <ul>
+                                <li>Ultrasonic Sensor (HC-SR04) – Measures garbage level</li>
+                                <li>Microcontroller (NodeMCU / ESP8266 / Arduino) – Processes sensor data</li>
+                                <li>Servo Motor – Controls the lid opening and locking mechanism</li>
+                                <li>Wi-Fi Module – For IoT connectivity</li>
+                                <li>Power Supply – Battery pack or solar panel</li>
+                                <li>Protective Housing – Weather-resistant design for outdoor usage</li>
+                            </ul>
+                            <h3>Software & IoT Stack</h3>
+                            <ul>
+                                <li>Arduino IDE – For microcontroller programming</li>
+                                <li>MQTT / HTTP Protocol – For data communication</li>
+                                <li>IoT Platform – Thingspeak, Firebase, or Blynk for cloud integration</li>
+                                <li>Web/Mobile Dashboard – To view bin status and alerts</li>
+                            </ul>
+                            <h3>Applications</h3>
+                            <ul>
+                                <li>Smart City Municipal Waste Management</li>
+                                <li>Corporate or University Campuses</li>
+                                <li>Industrial Zones and Housing Societies</li>
+                                <li>Public Event and Festival Grounds</li>
+                            <li>Medical or sealed device charging (e.g., implants, underwater sensors)</li>
+                            </ul>
+                            <h3>Benefits</h3>
+                            <ul>
+                                <li>Prevents overflow by keeping the lid closed when full</li>
+                                <li>Reduces health hazards and bad odor</li>
+                                <li>Optimizes waste collection routes</li>
+                                <li>Minimizes manual monitoring efforts</li>
+                                <li>Promotes a cleaner and greener environment</li>
+                            </ul>
+                        </div>
+
+                        <div id="project-detail-2" class="project-detail-content">
+                            <button class="close-detail-btn" aria-label="Close details">&times;</button>
+                            <h2>Wireless Energy Transmission – A Leap Toward Cable-Free Power (Details)</h2>
+                            <h3>Objective</h3>
+                            <p>This project demonstrates the transmission of electrical power wirelessly using resonant inductive coupling. Designed for efficiency and innovation, it aims to eliminate the need for physical wiring in low-power applications, highlighting future possibilities for seamless, contactless energy solutions.</p>
+                            <h3>Project Overview</h3>
+                            <p>The Wireless Energy Transmission system utilizes a pair of tuned copper coils—one transmitter and one receiver—to transfer power across a short distance without any physical connection. This proof-of-concept successfully showcases the feasibility of powering small electronic devices wirelessly, making it a significant step forward in modern energy transmission methods.</p>
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li><strong>Resonant Inductive Coupling:</strong> Utilizes magnetic resonance between transmitter and receiver coils for efficient power transfer.</li>
+                                <li><strong>Fully Wireless Operation:</strong> Demonstrates energy transfer without the use of any physical cables, reducing clutter and increasing device mobility.</li>
+                                <li><strong>Low-Power Device Charging:</strong> Capable of powering or charging small devices suchs as LEDs, sensors, or low-voltage circuits.</li>
+                                <li><strong>Hackathon Winning Design:</strong> Awarded first prize in a competitive hackathon for its practical innovation and execution in the field of green and smart technologies.</li>
+                                <li><strong>Compact and Scalable Setup:</strong> Designed using compact circuitry with the potential for scalability to higher loads or longer distances.</li>
+                            </ul>
+                            <h3>Technical Components</h3>
+                            <ul>
+                                <li>Copper Induction Coils – For generating and receiving magnetic fields</li>
+                                <li>Oscillator Circuit – Drives the transmitter coil at a resonant frequency</li>
+                                <li>Rectifier and Regulator – Converts received AC signal into stable DC output</li>
+                                <li>Power Source – Typically a DC power supply or battery for the transmitter</li>
+                                <li>LED Load / Test Circuit – Verifies successful energy transmission</li>
+                            </ul>
+                            <h3>Technology and Tools</h3>
+                            <ul>
+                                <li>Breadboard prototyping</li>
+                                <li>Soldered PCB version (optional)</li>
+                                <li>Frequency tuning using capacitors</li>
+                                <li>Arduino (optional) for monitoring or switching</li>
+                                <li>Multimeter and oscilloscope for measurement and validation</li>
+                            </ul>
+                            <h3>Applications</h3>
+                            <ul>
+                                <li>Smart City Municipal Waste Management</li>
+                                <li>Corporate or University Campuses</li>
+                                <li>Industrial Zones and Housing Societies</li>
+                                <li>Public Event and Festival Grounds</li>
+                            <li>Medical or sealed device charging (e.g., implants, underwater sensors)</li>
+                            </ul>
+                            <h3>Impact</h3>
+                            <ul>
+                                <li>Promotes the future of clean, cable-free energy</li>
+                                <li>Reduces mechanical wear from physical connectors</li>
+                                <li>Improves user convenience and device safety</li>
+                                <li>Encourages research in high-efficiency energy transfer systems</li>
+                            </ul>
+                        </div>
+
+                        <!-- NEW PROJECT DETAIL: Stock Management and Profit Analysis System -->
+                        <div id="project-detail-3" class="project-detail-content">
+                            <button class="close-detail-btn" aria-label="Close details">&times;</button>
+                            <h2>Stock Management and Profit Analysis System – Smart Investment Tracker (Details)</h2>
+                            <h3>Objective</h3>
+                            <p>This project presents a comprehensive Stock Management and Profit Analysis System, developed to simplify the tracking of stock purchases and sales. The system enables users to log, view, analyze, and manage investments, offering real-time calculations of profit/loss and insightful graphical reports. Designed with usability and data accuracy in mind, it aids both novice and experienced investors in organizing their portfolios efficiently.</p>
+                            <h3>Project Overview</h3>
+                            <p>The system is a desktop-based GUI application built using Python (Tkinter and CustomTkinter) and MySQL for backend storage. Users can perform CRUD operations on stock entries, automatically calculate total investment and profit, generate visual reports using Matplotlib, and export stock summaries as professionally formatted PDFs.</p>
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li><strong>Real-Time Profit Calculation:</strong> Automatically computes total cost and profit/loss based on buy/sell data input.</li>
+                                <li><strong>Matplotlib Visualization:</strong> Bar graphs display profitable and loss-making investments with color-coded clarity.</li>
+                                <li><strong>PDF Report Generation:</strong> Auto-generates a printable PDF summary of all stored transactions.</li>
+                                <li><strong>Search and Edit Functionality:</strong> Find and update specific entries by stock name and buy date.</li>
+                                <li><strong>Clean and Intuitive GUI:</strong> Built using CustomTkinter with a dark theme for better readability and user experience.</li>
+                                <li><strong>Validation and Error Handling:</strong> Ensures only valid inputs are processed, reducing user errors and improving reliability.</li>
+                                <li><strong>Hackathon-Proven Innovation:</strong> Concept evolved from practical project development and recognized in academic demos.</li>
+                            </ul>
+                            <h3>Technical Components</h3>
+                            <ul>
+                                <li><strong>MySQL Database (stock_info):</strong> Stores records of all stock transactions</li>
+                                <li><strong>Tkinter/CustomTkinter:</strong> GUI Provides interactive front-end interface</li>
+                                <li><strong>Matplotlib:</strong> Generates bar graphs for visual profit analysis</li>
+                                <li><strong>FPDF:</strong> Exports PDF reports of the stock transactions</li>
+                                <li><strong>Datetime Module:</strong> Validates and formats input dates</li>
+                                <li><strong>Treeview Widget:</strong> Displays real-time tabular data within the app</li>
+                                <li><strong>Entry Widgets + Variables:</strong> Captures user inputs and performs calculations</li>
+                            </ul>
+                            <h3>Technology and Tools Used</h3>
+                            <ul>
+                                <li>Python 3.x</li>
+                                <li>CustomTkinter / Tkinter</li>
+                                <li>MySQL (XAMPP / Workbench)</li>
+                                <li>Matplotlib</li>
+                                <li>FPDF (Python PDF Library)</li>
+                                <li>Datetime, OS, and Standard Python Libraries</li>
+                                <li>Visual Studio Code or PyCharm for development</li>
+                            </ul>
+                            <h3>Applications</h3>
+                            <ul>
+                                <li>Personal Investment Tracking</li>
+                                <li>Finance Labs and Teaching Tools</li>
+                                <li>Small Business Portfolio Management</li>
+                                <li>Academic Project Demonstration</li>
+                                <li>Automated Recordkeeping for Low-volume Traders</li>
+                            </ul>
+                            <h3>Impact</h3>
+                            <ul>
+                                <li>Reduces manual data entry and spreadsheet errors</li>
+                                <li>Encourages financial literacy through simplified analysis</li>
+                                <li>Enhances decision-making through clear visual insights</li>
+                                <li>Promotes better organization of stock portfolio records</li>
+                                <li>Enables fast report generation for review and submission</li>
+                            </ul>
+                            <h3>Highlights</h3>
+                            <ul>
+                                <li>Easily extensible to support APIs (e.g., live stock market feeds)</li>
+                                <li>Capable of multi-user login/register (optional login module prepared)</li>
+                            </ul>
+                            <h3>Example Use Case Flow</h3>
+                            <ul>
+                                <li>Insert Record → Enter stock name, price, quantity, dates → Auto-calculate total & profit</li>
+                                <li>View Record → Table refreshes with color-coded tags (green: profit, red: loss)</li>
+                                <li>Generate Graph → Bar chart comparison of all stocks</li>
+                                <li>Generate PDF → Save report with all transactions</li>
+                                <li>Update/Delete → Modify or remove existing entries easily</li>
+                            </ul>
+                        </div>
+                        <!-- END NEW PROJECT DETAIL -->
+
+                        <!-- NEW PROJECT DETAIL: Smart Health Monitoring System for Kids -->
+                        <div id="project-detail-4" class="project-detail-content">
+                            <button class="close-detail-btn" aria-label="Close details">&times;</button>
+                            <h2>Smart Health Monitoring System for Kids – Empowering Early Detection through Machine Learning (Details)</h2>
+                            <h3>Objective</h3>
+                            <p>This project aims to assist parents, guardians, and pediatric health professionals in monitoring children's health conditions through predictive machine learning models. The system facilitates early detection of common health issues and provides actionable guidance, dietary suggestions, and visual analytics, thereby encouraging proactive child healthcare.</p>
+                            <h3>Project Overview</h3>
+                            <p>The Smart Health Monitoring System for Kids leverages machine learning models trained on health-related data to predict a child's susceptibility to illnesses like cold/flu, stress, and poor sleep quality. Upon entering basic health metrics via a simple web interface, the system analyzes the data, makes predictions, and provides insightful recommendations including risk factors, potential consequences, and dietary interventions.</p>
+                            <p>This intelligent health assistant can be used at home or in schools for routine check-ups, providing a user-friendly and tech-driven alternative to traditional manual assessments.</p>
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li><strong>Multiple Health Predictions:</strong></li>
+                                <ul>
+                                    <li>Cold/Flu Risk</li>
+                                    <li>Mental Stress Score</li>
+                                    <li>Sleep Quality Index</li>
+                                </ul>
+                                <li><strong>Reason-Based Diagnosis:</strong></li>
+                                <ul>
+                                    <li>For each unhealthy condition predicted, the system provides:</li>
+                                    <li>Explanation of why the issue occurred</li>
+                                    <li>Potential consequences if not addressed</li>
+                                    <li>Suggestions to improve the condition</li>
+                                </ul>
+                                <li><strong>Dietary Recommendations:</strong></li>
+                                <ul>
+                                    <li>List of healthy foods based on condition</li>
+                                    <li>Calories and nutrients listed per food item</li>
+                                </ul>
+                                <li><strong>Graphical Visualization:</strong></li>
+                                <ul>
+                                    <li>Interactive bar/line charts showing prediction output</li>
+                                    <li>Trend analysis for repeated inputs (if extended)</li>
+                                </ul>
+                                <li><strong>PDF Report Generation:</strong></li>
+                                <ul>
+                                    <li>Downloadable health summary for each child</li>
+                                    <li>Stylized and structured using FPDF or ReportLab</li>
+                                </ul>
+                                <li><strong>No Login Needed:</strong></li>
+                                <ul>
+                                    <li>Opens directly to the prediction form for ease of use</li>
+                                </ul>
+                            </ul>
+                            <h3>Technical Components</h3>
+                            <div class="table-container" style="overflow-x:auto;">
+                                <table style="width:100%; border-collapse: collapse; margin-bottom: 1rem;">
+                                    <thead>
+                                        <tr style="background-color: #f2f2f2;">
+                                            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Component</th>
+                                            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Description</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Python + Flask</td>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Backend server and route handling</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">HTML/CSS</td>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Frontend form and UI</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Random Forest Model</td>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Predictive ML model trained on health data</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Pandas + NumPy</td>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Data preprocessing and calculations</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Matplotlib / Plotly</td>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Graph plotting for prediction results</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">FPDF / ReportLab</td>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">PDF report generation</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">Excel Dataset</td>
+                                            <td style="border: 1px solid #ddd; padding: 8px;">full_kids_health_dataset.xlsx for training</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <h3>Technology Stack</h3>
+                            <ul>
+                                <li>Frontend: HTML, CSS (Bootstrap optional)</li>
+                                <li>Backend: Python with Flask</li>
+                                <li>ML Library: scikit-learn</li>
+                                <li>Database: Not required (Stateless prediction)</li>
+                                <li>PDF Tool: ReportLab or FPDF</li>
+                                <li>Graph Tools: Matplotlib or Plotly</li>
+                            </ul>
+                            <h3>Workflow</h3>
+                            <ul>
+                                <li>User enters child’s health metrics (e.g., sleep hours, stress level, etc.)</li>
+                                <li>Data is sent to the Flask backend.</li>
+                                <li>Backend loads pre-trained models from model.py (via joblib).</li>
+                                <li>Predictions are made:</li>
+                                <ul>
+                                    <li>Cold/Flu Risk</li>
+                                    <li>Mental Stress Score</li>
+                                    <li>Sleep Quality Index</li>
+                                </ul>
+                                <li>Results are:</li>
+                                <ul>
+                                    <li>Displayed with reasons and consequences</li>
+                                    <li>Supplemented with dietary suggestions</li>
+                                    <li>Shown via graphs</li>
+                                </ul>
+                                <li>Optionally, user can download a PDF report.</li>
+                            </ul>
+                            <h3>Applications</h3>
+                            <ul>
+                                <li>Home-Based Child Care</li>
+                                <li>Pediatric Clinics</li>
+                                <li>School Health Monitoring</li>
+                                <li>Rural Health Camps</li>
+                                <li>NGO / Government Health Drives</li>
+                            </ul>
+                            <h3>Impact</h3>
+                            <ul>
+                                <li>Empowers parents and caretakers to act early.</li>
+                                <li>Encourages preventive health culture for children.</li>
+                                <li>Reduces minor issues from becoming major medical problems.</li>
+                                <li>Introduces kids to digital health monitoring early.</li>
+                                <li>Fosters ML application in day-to-day family life.</li>
+                            </ul>
+                            <h3>Future Enhancements</h3>
+                            <ul>
+                                <li>Integrate with wearable devices (IoT sensors)</li>
+                                <li>Enable multi-child tracking dashboard for schools</li>
+                                <li>Add vaccination tracking and reminders</li>
+                                <li>Mobile app version for greater accessibility</li>
+                                <li>Save prediction history locally or via Firebase</li>
+                            </ul>
+                        </div>
+                        <!-- END NEW PROJECT DETAIL -->
+
+                    </div>
+                </div>
+            </section>
+            
+            <section id="resume" class="page-section">
+                <div class="section-card">
+                    <h1>My Resume</h1>
+                    <p>You can download my full resume for more details:</p>
+                    <a href="https://drive.google.com/uc?export=download&id=1YGm8sDJ638-GCfF1WVQf5pY6YPr6UuR7" class="resume-download-btn" download="Gopinath_S_Resume.pdf">Download Resume (PDF)</a>
+                    <hr style="margin: 2rem 0; border-color: var(--border-color);">
+                    <div class="resume-section">
+                        <h3>Education</h3>
+                        <ul>
+                            <li><strong>Master of Computer Applications (MCA)</strong><br> Coimbatore Institute of Technology (2024 - 2026)</li>
+                            <li><strong>Bachelor of Computer Applications (BCA)</strong> - 77%<br> Bishop Heber College (2021 - 2024)</li>
+                            <li><strong>HSC</strong> - 81%<br> Lakshmi Matriculation Higher Secondary School (2020 - 2021)</li>
+                            <li><strong>SSLC</strong> - 77%<br> Montfort Matriculation School (2018 - 2019)</li>
+                        </ul>
+                    </div>
+                    <div class="resume-section">
+                        <h3>Achievements</h3>
+                        <!-- NEW ACHIEVEMENT SLIDER CONTAINER -->
+                        <div class="achievement-slider">
+                            <div class="achievement-slides-container">
+                                <!-- ACHIEVEMENT CARD: Winner – Socio-Tech Hackathon 2024 -->
+                                <div class="achievement-slide" data-achievement-index="0">
+                                    <div class="project-post-card"> <!-- Reusing project-post-card for consistent styling -->
+                                        <div class="post-header">
+                                            <img src="assects/profile1.jpg" alt="Gopinath S" class="post-profile-pic">
+                                            <div class="post-author-info">
+                                                <span class="post-author-name">Gopinath S</span>
+                                                <span class="post-timestamp">Achievement • Hackathon, Wireless Energy</span>
+                                            </div>
+                                        </div>
+                                        <div class="post-content">
+                                            <h3 class="post-title">Winner – Socio-Tech Hackathon 2024</h3>
+                                            <p class="post-description">
+                                                Secured First Place among 150+ colleges for the Wireless Energy Transmission project at KPR College of Technology, Coimbatore.
+                                            </p>
+                                            <div class="post-media">
+                                                <img src="assects/winner.jpg" alt="Socio-Tech Hackathon Winner">
+                                            </div>
+                                        </div>
+                                        <div class="post-actions">
+                                            <span><i class="action-icon">👍</i> Like</span>
+                                            <span><i class="action-icon">💬</i> Comment</span>
+                                            <span><i class="action-icon">↪️</i> Share</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- END ACHIEVEMENT CARD -->
+
+                                <!-- NEW ACHIEVEMENT CARD: Best Outgoing Project – 2024 -->
+                                <div class="achievement-slide" data-achievement-index="1">
+                                    <div class="project-post-card">
+                                        <div class="post-header">
+                                            <img src="assects/profile1.jpg" alt="Gopinath S" class="post-profile-pic">
+                                            <div class="post-author-info">
+                                                <span class="post-author-name">Gopinath S</span>
+                                                <span class="post-timestamp">Achievement • Smart Waste, IoT</span>
+                                            </div>
+                                        </div>
+                                        <div class="post-content">
+                                            <h3 class="post-title">Best Outgoing Project – 2024</h3>
+                                            <p class="post-description">
+                                                Awarded for the Smart Waste Management System at Bishop Heber College, recognized for innovation and social impact.
+                                            </p>
+                                            <div class="post-media">
+                                                <img src="assects/outgoing.jpg" alt="Best Outgoing Project Winner">
+                                            </div>
+                                        </div>
+                                        <div class="post-actions">
+                                            <span><i class="action-icon">👍</i> Like</span>
+                                            <span><i class="action-icon">💬</i> Comment</span>
+                                            <span><i class="action-icon">↪️</i> Share</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- END NEW ACHIEVEMENT CARD -->
+
+                                <!-- NEW ACHIEVEMENT CARD: Joint Secretary – Department of Computer Applications -->
+                                <div class="achievement-slide" data-achievement-index="2">
+                                    <div class="project-post-card">
+                                        <div class="post-header">
+                                            <img src="assects/profile1.jpg" alt="Gopinath S" class="post-profile-pic">
+                                            <div class="post-author-info">
+                                                <span class="post-author-name">Gopinath S</span>
+                                                <span class="post-timestamp">Achievement • Leadership, Event Mgmt</span>
+                                            </div>
+                                        </div>
+                                        <div class="post-content">
+                                            <h3 class="post-title">Joint Secretary – Department of Computer Applications</h3>
+                                            <p class="post-description">
+                                                Contributed to organizing departmental events, workshops, and intercollegiate symposiums at Bishop Heber College (2023-2024).
+                                            </p>
+                                            <div class="post-media">
+                                                <img src="assects/school.jpg" alt="Joint Secretary Achievement">
+                                            </div>
+                                        </div>
+                                        <div class="post-actions">
+                                            <span><i class="action-icon">👍</i> Like</span>
+                                            <span><i class="action-icon">💬</i> Comment</span>
+                                            <span><i class="action-icon">↪️</i> Share</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- END NEW ACHIEVEMENT CARD -->
+
+                            </div>
+                            <!-- Achievement slider buttons (optional, if more than one achievement) -->
+                            <button class="slider-btn prev-btn achievement-prev-btn" aria-label="Previous Achievement">&larr;</button>
+                            <button class="slider-btn next-btn achievement-next-btn" aria-label="Next Achievement">&rarr;</button>
+                        </div>
+                        <!-- END NEW ACHIEVEMENT SLIDER CONTAINER -->
+
+                        <!-- NEW ACHIEVEMENT DETAIL AREA -->
+                        <div id="achievement-detail-area">
+                            <!-- ACHIEVEMENT DETAIL: Winner – Socio-Tech Hackathon 2024 -->
+                            <div id="achievement-detail-0" class="project-detail-content"> <!-- Reusing project-detail-content -->
+                                <button class="close-detail-btn" aria-label="Close details">&times;</button>
+                                <h2>Winner – Socio-Tech Hackathon 2024 (Details)</h2>
+                                <h3>Hosted by:</h3>
+                                <p>KPR College of Technology, Coimbatore</p>
+                                <h3>Achievement:</h3>
+                                <p>First Place among 150+ participating colleges</p>
+                                <h3>Project:</h3>
+                                <p>Wireless Energy Transmission</p>
+                                <p>Designed a solution for transmitting power without cables, aimed at improving mobility and reducing physical wiring. The project stood out for its innovation, practical relevance, and presentation clarity.</p>
+                                <div class="post-media">
+                                   <!---- <img src="assects/winner.jpg" alt="Socio-Tech Hackathon Winner Detail">-->
+                                </div>
+                            </div>
+                            <!-- END ACHIEVEMENT DETAIL -->
+
+                            <!-- NEW ACHIEVEMENT DETAIL: Best Outgoing Project – 2024 -->
+                            <div id="achievement-detail-1" class="project-detail-content">
+                                <button class="close-detail-btn" aria-label="Close details">&times;</button>
+                                <h2>Best Outgoing Project – 2024 (Details)</h2>
+                                <h3>Project Title:</h3>
+                                <p>Smart Waste Management System</p>
+                                <h3>Institution:</h3>
+                                <p>Bishop Heber College</p>
+                                <h3>Overview:</h3>
+                                <p>Aimed at enhancing cleanliness and efficiency in urban waste collection, this project introduced a smart monitoring system using sensors and data-driven routing for better municipal waste handling.</p>
+                                <h3>Key Highlights:</h3>
+                                <ul>
+                                    <li>Automated bin-level detection</li>
+                                    <li>Real-time monitoring and alerts</li>
+                                    <li>Route optimization for collection</li>
+                                    <li>Designed for smart city scalability</li>
+                                </ul>
+                                <h3>Achievement:</h3>
+                                <p>Awarded Best Outgoing Project of 2024 for innovation, practicality, and social impact.</p>
+                                <div class="post-media">
+                                    <img src="assects/award.jpg" alt="Best Outgoing Project Detail">
+                                </div>
+                            </div>
+                            <!-- END NEW ACHIEVEMENT DETAIL -->
+
+                            <!-- NEW ACHIEVEMENT DETAIL: Joint Secretary – Department of Computer Applications -->
+                            <div id="achievement-detail-2" class="project-detail-content">
+                                <button class="close-detail-btn" aria-label="Close details">&times;</button>
+                                <h2>Joint Secretary – Department of Computer Applications (Details)</h2>
+                                <h3>Institution:</h3>
+                                <p>Bishop Heber College | 2023 – 2024</p>
+                                <h3>Overview:</h3>
+                                <p>As Joint Secretary, I actively contributed to organizing departmental events, workshops, and intercollegiate symposiums. This role provided opportunities to represent the department across various colleges and schools, enhancing my leadership, coordination, and communication skills. Through these experiences, I gained valuable exposure to diverse academic and technical environments, broadening my perspective and professional network.</p>
+                                <div class="post-media">
+                                    <img src="assects/js.jpg" alt="Joint Secretary Achievement Detail">
+                                </div>
+                            </div>
+                            <!-- END NEW ACHIEVEMENT DETAIL -->
+
+                        </div>
+                        <!-- END NEW ACHIEVEMENT DETAIL AREA -->
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Contact Section -->
+            <section id="contact" class="page-section">
+                <div class="container section-card">
+                    <h2 class="text-center mb-6">Contact Me</h2> <!-- Updated heading and added Tailwind classes for centering and margin-bottom -->
+                    <div class="contact-links-container">
+                        <!-- Email Link -->
+                        <a href="mailto:gopinaths3311@gmail.com" class="contact-link" aria-label="Email Gopinath">
+                            <i class="fas fa-envelope contact-icon"></i> <!-- Font Awesome Email Icon -->
+                            <span class="contact-text">gopinaths3311@gmail.com</span>
+                        </a>
+                        <!-- LinkedIn Link -->
+                        <a href="https://www.linkedin.com/in/gopi3311" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="LinkedIn Profile">
+                            <i class="fab fa-linkedin contact-icon"></i> <!-- Font Awesome LinkedIn Icon -->
+                            <span class="contact-text">www.linkedin.com/in/gopi3311</span>
+                        </a>
+                        <!-- GitHub Link -->
+                        <a href="https://github.com/Gopi3113" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="GitHub Profile">
+                            <i class="fab fa-github contact-icon"></i> <!-- Font Awesome GitHub Icon -->
+                            <span class="contact-text">https://github.com/Gopi3113</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; <span id="current-year"></span> Gopinath S. All Rights Reserved.</p>
+        </footer>
+
+        <button id="scrollToTopBtn" title="Go to top">&uarr;</button>
+
+        <!-- GSAP is included but not directly used by the splash screen logic here -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+        <!-- The script.js file will contain the splash screen logic -->
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>
